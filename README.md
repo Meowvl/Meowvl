@@ -26,6 +26,10 @@
 ╰┈➤ C+H always even if i don't have it in my name, like yes come cuddle w me<3
 </p>
 
+<p><img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/fc8c27af-948d-4135-8367-c6fba341af76" />
+╰┈➤ I love making gift ponies soo pspsp
+</p>
+
 <img width="200" height="113" alt="image" src="https://github.com/user-attachments/assets/fbd8ca11-9ed8-49b2-a23e-1e0a567678e7" /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/0d5954e2-e0ff-4f28-8777-1a2f22f4ee2d" />
 <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/d656a2cb-c901-4f64-8b0c-b0cce124520f"  /> <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/75caedfb-159d-4aeb-aaec-07835573deb7" /> 
 
